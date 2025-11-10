@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NoteVault — UI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>NoteVault</h1>
+    <div id="auth-area"></div>
+  </header>
+
+  <main>
+    <section id="auth-section" class="card">
+      <div id="auth-forms">
+        <div id="login-form">
+          <h2>Login</h2>
+          <input id="login-email" placeholder="Email" />
+          <input id="login-password" type="password" placeholder="Password" />
+          <button id="btn-login">Login</button>
+        </div>
+
+        <div id="register-form">
+          <h2>Register</h2>
+          <input id="reg-name" placeholder="Name" />
+          <input id="reg-email" placeholder="Email" />
+          <input id="reg-password" type="password" placeholder="Password" />
+          <button id="btn-register">Register</button>
+        </div>
+      </div>
+      <div id="auth-msg" class="muted"></div>
+    </section>
+
+    <section id="notes-section" class="card hidden">
+      <h2>Your Notes</h2>
+      <div id="new-note">
+        <input id="note-title" placeholder="Title" />
+        <textarea id="note-content" placeholder="Content"></textarea>
+        <button id="btn-create">Create Note</button>
+      </div>
+      <div id="notes-list"></div>
+    </section>
+  </main>
+
+  <template id="note-template">
+    <div class="note card small">
+      <h3 class="note-title"></h3>
+      <p class="note-content"></p>
+      <div class="note-actions">
+        <button class="btn-edit">Edit</button>
+        <button class="btn-archive">Archive</button>
+        <button class="btn-delete">Delete</button>
+      </div>
+    </div>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

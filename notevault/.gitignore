@@ -1,0 +1,6 @@
+/.env
+/vendor/
+/data/*.sqlite
+/data/.jwt_secret
+/vendor
+/composer.lock

@@ -1,0 +1,22 @@
+/* Improved styling for NoteVault UI */
+:root{--bg:#f4f6f8;--card:#fff;--accent:#1976d2;--muted:#6b7280}
+*{box-sizing:border-box}
+body{font-family:Segoe UI,Arial,sans-serif;background:var(--bg);margin:0;padding:24px;color:#111}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+header h1{margin:0;font-size:20px}
+.card{background:var(--card);padding:16px;border-radius:8px;box-shadow:0 6px 18px rgba(17,24,39,0.06)}
+.small{padding:8px}
+.muted{color:var(--muted);margin-top:8px}
+.hidden{display:none}
+#auth-forms{display:flex;gap:16px}
+input,textarea{width:100%;padding:10px;margin:6px 0;border:1px solid #e5e7eb;border-radius:6px;font-size:14px}
+#auth-section,#notes-section{max-width:1000px;margin-bottom:12px}
+#new-note{display:grid;grid-template-columns:1fr 320px;gap:12px}
+#new-note textarea{min-height:96px}
+#notes-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:12px}
+.note{min-height:120px}
+.note-actions{display:flex;gap:8px;justify-content:flex-end}
+button{background:var(--accent);color:#fff;border:none;padding:8px 12px;border-radius:6px;cursor:pointer}
+button.secondary{background:#6b7280}
+
+@media(max-width:720px){#auth-forms{flex-direction:column}#new-note{grid-template-columns:1fr}}
